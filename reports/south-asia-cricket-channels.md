@@ -1,8 +1,8 @@
 # South Asia and Cricket Working Channels
 
-Generated: 2026-12-12T15:26:25.120445+00:00
+Generated: 2026-12-13T14:14:32.471016+00:00
 Playlist: `south_asia_cricket.m3u`
-Working channels: 282
+Working channels: 287
 
 1. Zee 24 Ghanta | News | https://d2dsoyvkr33m05.cloudfront.net/index_4.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0001-zee-24-ghanta.jpg`
@@ -48,148 +48,148 @@ Working channels: 282
    - Screenshot: `screenshots/south-asia-cricket/0021-sansad-tv-2-hd-1080p.jpg`
 22. জাগো টিভি | News | http://banglajagotv.livebox.co.in:80/banglajagohls/24x7.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0022-channel.jpg`
-23. Aaj Ki Khabar (1080p) | News | https://stream.ottlive.co.in/aajkikhabar/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0023-aaj-ki-khabar-1080p.jpg`
-24. ABC News (India) (1080p) | News | https://stream.ottlive.co.in/abcnews/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0024-abc-news-india-1080p.jpg`
-25. AKD Calcutta News (1080p) | News | https://live.legitpro.co.in/cnnnews/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0025-akd-calcutta-news-1080p.jpg`
-26. Akhon Kolkata (478p) | News | https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0026-akhon-kolkata-478p.jpg`
-27. Ananda Barta (720p) | News | https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0027-ananda-barta-720p.jpg`
-28. ANB News (1080p) | News | https://stream.ottlive.co.in/anb/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0028-anb-news-1080p.jpg`
-29. APN (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0029-apn-576p.jpg`
-30. Asian News (1080p) | News | https://stream.ottlive.co.in/asiannews/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0030-asian-news-1080p.jpg`
-31. Awaaz India TV (720p) [Not 24/7] | News | https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0031-awaaz-india-tv-720p-not-24-7.jpg`
-32. Bangla Jago (720p) | News | https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0032-bangla-jago-720p.jpg`
-33. Bansal News (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0033-bansal-news-1080p.jpg`
-34. Bharat AtoZ (720p) | News | https://live.ekamraott.com/4tv/bharata2z/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0034-bharat-atoz-720p.jpg`
-35. Bharat Express (1080p) | News | https://stream.ottlive.co.in/bharatexpress/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0035-bharat-express-1080p.jpg`
-36. Bharat24 (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0036-bharat24-1080p.jpg`
-37. BHI Channel (720p) | News | https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0037-bhi-channel-720p.jpg`
-38. BSTV (India) (720p) | News | https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0038-bstv-india-720p.jpg`
-39. C-10 (576p) | News | https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0039-c-10-576p.jpg`
-40. CTVN AKD Plus (1080p) | News | https://live.legitpro.co.in/ctvnakdplus/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0040-ctvn-akd-plus-1080p.jpg`
-41. DNN (576p) | News | https://fta.ektv.in/live/592/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0041-dnn-576p.jpg`
-42. Ekushey TV (480p) | News | https://ekusheyserver.com/etvlivesn.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0042-ekushey-tv-480p.jpg`
-43. First India News (576p) | News | https://fta.ektv.in/live/596/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0043-first-india-news-576p.jpg`
-44. Global India (720p) | News | https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0044-global-india-720p.jpg`
-45. Globe TV (720p) | News | https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0045-globe-tv-720p.jpg`
-46. Har Khabar (576p) | News | https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0046-har-khabar-576p.jpg`
-47. Headlines Tripura (720p) | News | https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0047-headlines-tripura-720p.jpg`
-48. High News (480p) | News | https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0048-high-news-480p.jpg`
-49. Hindi Khabar (1080p) | News | https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0049-hindi-khabar-1080p.jpg`
-50. HNN 24x7 (576p) | News | https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0050-hnn-24x7-576p.jpg`
-51. IBC 24 (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0051-ibc-24-1080p.jpg`
-52. IN 24 News (1080p) | News | https://stream.ottlive.co.in/in24news/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0052-in-24-news-1080p.jpg`
-53. Ind 24 (720p) | News | https://livestream.jswk.online/ind24/live/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0053-ind-24-720p.jpg`
-54. India Daily Live (1080p) | News | https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0054-india-daily-live-1080p.jpg`
-55. India News (576p) | News | https://fta.ektv.in/live/297/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0055-india-news-576p.jpg`
-56. India News Haryana (576p) | News | https://fta.ektv.in/live/590/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0056-india-news-haryana-576p.jpg`
-57. India News Madhya Pradesh/Chhattisgarh (576p) | News | https://fta.ektv.in/live/600/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0057-india-news-madhya-pradesh-chhattisgarh-576p.jpg`
-58. India News Rajasthan (576p) | News | https://fta.ektv.in/live/601/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0058-india-news-rajasthan-576p.jpg`
-59. India News Uttar Pradesh (576p) | News | https://fta.ektv.in/live/304/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0059-india-news-uttar-pradesh-576p.jpg`
-60. India Voice (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0060-india-voice-576p.jpg`
-61. INH 24x7 (576p) | News | https://fta.ektv.in/live/99/99_0.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0061-inh-24x7-576p.jpg`
-62. Jai Maharashtra (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0062-jai-maharashtra-576p.jpg`
-63. Janta TV (576p) | News | https://fta.ektv.in/live/106/106_0.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0063-janta-tv-576p.jpg`
-64. Jantantra TV (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0064-jantantra-tv-576p.jpg`
-65. JK 24x7 News (576p) | News | https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0065-jk-24x7-news-576p.jpg`
-66. K News India (576p) | News | https://fta.ektv.in/live/100/100_0.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0066-k-news-india-576p.jpg`
-67. Kadak (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0067-kadak-1080p.jpg`
-68. Kashish News (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0068-kashish-news-576p.jpg`
-69. KBP Times (1080p) | News | https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0069-kbp-times-1080p.jpg`
-70. Khabar Fast (576p) | News | https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-   - Screenshot: `screenshots/south-asia-cricket/0070-khabar-fast-576p.jpg`
-71. Khabrain Abhi Tak (576p) | News | https://fta.ektv.in/live/308/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0071-khabrain-abhi-tak-576p.jpg`
-72. Kolkata TV (1080p) | News | https://cdn.ottlive.co.in/kolkatatv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0072-kolkata-tv-1080p.jpg`
-73. Live Times (720p) | News | https://stream.ottlive.co.in/livetimetv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0073-live-times-720p.jpg`
-74. Lokmat Bharat (1080p) | News | https://stream.ottlive.co.in/lokmatbharat/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0074-lokmat-bharat-1080p.jpg`
-75. Lokshahi News (576p) | News | https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0075-lokshahi-news-576p.jpg`
-76. Media9 (1080p) | News | https://media9news.akamaized.net/media9/hls/media9tv.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0076-media9-1080p.jpg`
-77. Nation News (720p) | News | https://server.playontv.in/nationnews/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0077-nation-news-720p.jpg`
-78. Naxatra News Hindi (576p) | News | https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-   - Screenshot: `screenshots/south-asia-cricket/0078-naxatra-news-hindi-576p.jpg`
-79. NDTV Madhya Pradesh Chhattisgarh (1080p) | News | https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0079-ndtv-madhya-pradesh-chhattisgarh-1080p.jpg`
-80. NDTV Marathi (1080p) | News | https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0080-ndtv-marathi-1080p.jpg`
-81. NDTV Rajasthan (1080p) | News | https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0081-ndtv-rajasthan-1080p.jpg`
-82. NE News (576p) | News | https://fta.ektv.in/live/681/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0082-ne-news-576p.jpg`
-83. News 1 India (576p) | News | https://fta.ektv.in/live/102/102_0.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0083-news-1-india-576p.jpg`
-84. News 21 (1080p) | News | https://stream.ottlive.co.in/news21/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0085-news-21-1080p.jpg`
-85. News Daily 24 (576p) | News | https://fta.ektv.in/live/316/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0086-news-daily-24-576p.jpg`
-86. News India 24x7 (576p) | News | https://cdn.pishow.tv/ott/live/273/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0087-news-india-24x7-576p.jpg`
-87. News Leader (576p) | News | https://stream.ottlive.co.in/newsleader/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0088-news-leader-576p.jpg`
-88. News Live Bangla (576p) | News | https://cdn.pishow.tv/ott/live/10003/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0089-news-live-bangla-576p.jpg`
-89. News Marathi 24x7 (1080p) | News | https://stream.ottlive.co.in/newsmarathi/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0090-news-marathi-24x7-1080p.jpg`
-90. News State Maharashtra Goa (720p) | News | https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0091-news-state-maharashtra-goa-720p.jpg`
-91. News TV India (720p) | News | https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0092-news-tv-india-720p.jpg`
-92. News18 Bangla (1080p) | News | https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0093-news18-bangla-1080p.jpg`
-93. News18 Bihar Jharkhand (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0094-news18-bihar-jharkhand-1080p.jpg`
+23. AKD Calcutta News (1080p) | News | https://live.legitpro.co.in/cnnnews/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0023-akd-calcutta-news-1080p.jpg`
+24. Akhon Kolkata (478p) | News | https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0024-akhon-kolkata-478p.jpg`
+25. Ananda Barta (720p) | News | https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0025-ananda-barta-720p.jpg`
+26. APN (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0026-apn-576p.jpg`
+27. Asian News (1080p) | News | https://stream.ottlive.co.in/asiannews/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0027-asian-news-1080p.jpg`
+28. Awaaz India TV (720p) [Not 24/7] | News | https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0028-awaaz-india-tv-720p-not-24-7.jpg`
+29. Bangla Jago (720p) | News | https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0029-bangla-jago-720p.jpg`
+30. Bansal News (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0030-bansal-news-1080p.jpg`
+31. Bharat AtoZ (720p) | News | https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0031-bharat-atoz-720p.jpg`
+32. Bharat Express (1080p) | News | https://stream.ottlive.co.in/bharatexpress/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0032-bharat-express-1080p.jpg`
+33. Bharat24 (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0033-bharat24-1080p.jpg`
+34. BHI Channel (720p) | News | https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0034-bhi-channel-720p.jpg`
+35. BSTV (India) (720p) | News | https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0035-bstv-india-720p.jpg`
+36. C-10 (576p) | News | https://samitaorigin.tangotv.in/C10/SAMITAORIGIN/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0036-c-10-576p.jpg`
+37. CTVN AKD Plus (1080p) | News | https://live.legitpro.co.in/ctvnakdplus/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0037-ctvn-akd-plus-1080p.jpg`
+38. DNN (576p) | News | https://fta.ektv.in/live/592/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0038-dnn-576p.jpg`
+39. Ekushey TV (480p) | News | https://ekusheyserver.com/etvlivesn.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0039-ekushey-tv-480p.jpg`
+40. First India News (576p) | News | https://fta.ektv.in/live/596/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0040-first-india-news-576p.jpg`
+41. Global India (720p) | News | https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0041-global-india-720p.jpg`
+42. Globe TV (720p) | News | https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0042-globe-tv-720p.jpg`
+43. Har Khabar (576p) | News | https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0043-har-khabar-576p.jpg`
+44. Headlines Tripura (720p) | News | https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0044-headlines-tripura-720p.jpg`
+45. High News (480p) | News | https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0045-high-news-480p.jpg`
+46. Hindi Khabar (1080p) | News | https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0046-hindi-khabar-1080p.jpg`
+47. HNN 24x7 (576p) | News | https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0047-hnn-24x7-576p.jpg`
+48. IBC 24 (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0048-ibc-24-1080p.jpg`
+49. IN 24 News (1080p) | News | https://stream.ottlive.co.in/in24news/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0049-in-24-news-1080p.jpg`
+50. Ind 24 (720p) | News | https://livestream.jswk.online/ind24/live/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0050-ind-24-720p.jpg`
+51. India Daily Live (1080p) | News | https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0051-india-daily-live-1080p.jpg`
+52. India News (576p) | News | https://fta.ektv.in/live/297/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0052-india-news-576p.jpg`
+53. India News Haryana (576p) | News | https://fta.ektv.in/live/590/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0053-india-news-haryana-576p.jpg`
+54. India News Madhya Pradesh/Chhattisgarh (576p) | News | https://fta.ektv.in/live/600/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0054-india-news-madhya-pradesh-chhattisgarh-576p.jpg`
+55. India News Rajasthan (576p) | News | https://fta.ektv.in/live/601/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0055-india-news-rajasthan-576p.jpg`
+56. India News Uttar Pradesh (576p) | News | https://fta.ektv.in/live/304/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0056-india-news-uttar-pradesh-576p.jpg`
+57. India Voice (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/indiavoice/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0057-india-voice-576p.jpg`
+58. INH 24x7 (576p) | News | https://fta.ektv.in/live/99/99_0.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0058-inh-24x7-576p.jpg`
+59. Jai Maharashtra (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0059-jai-maharashtra-576p.jpg`
+60. Janta TV (576p) | News | https://fta.ektv.in/live/106/106_0.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0060-janta-tv-576p.jpg`
+61. Jantantra TV (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0061-jantantra-tv-576p.jpg`
+62. JK 24x7 News (576p) | News | https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0062-jk-24x7-news-576p.jpg`
+63. K News India (576p) | News | https://fta.ektv.in/live/100/100_0.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0063-k-news-india-576p.jpg`
+64. Kadak (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0064-kadak-1080p.jpg`
+65. Kashish News (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0065-kashish-news-576p.jpg`
+66. KBC News (1080p) | News | https://stream.ottlive.co.in/kbcnews/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0066-kbc-news-1080p.jpg`
+67. KBP Times (1080p) | News | https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0067-kbp-times-1080p.jpg`
+68. Khabar Fast (576p) | News | https://d2gvyg6lvauoko.cloudfront.net/230226/khabarfast/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+   - Screenshot: `screenshots/south-asia-cricket/0068-khabar-fast-576p.jpg`
+69. Khabrain Abhi Tak (576p) | News | https://fta.ektv.in/live/308/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0069-khabrain-abhi-tak-576p.jpg`
+70. Kolkata TV (1080p) | News | https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0070-kolkata-tv-1080p.jpg`
+71. Live Times (720p) | News | https://stream.ottlive.co.in/livetimetv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0071-live-times-720p.jpg`
+72. Lokmat Bharat (1080p) | News | https://stream.ottlive.co.in/lokmatbharat/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0072-lokmat-bharat-1080p.jpg`
+73. Lokshahi News (576p) | News | https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0073-lokshahi-news-576p.jpg`
+74. Media9 (1080p) | News | https://media9news.akamaized.net/media9/hls/media9tv.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0074-media9-1080p.jpg`
+75. NAN TV (720p) | News | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0075-nan-tv-720p.jpg`
+76. Nation News (720p) | News | https://server.playontv.in/nationnews/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0076-nation-news-720p.jpg`
+77. Naxatra News Hindi (576p) | News | https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+   - Screenshot: `screenshots/south-asia-cricket/0077-naxatra-news-hindi-576p.jpg`
+78. NDTV Madhya Pradesh Chhattisgarh (1080p) | News | https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0078-ndtv-madhya-pradesh-chhattisgarh-1080p.jpg`
+79. NDTV Marathi (1080p) | News | https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0079-ndtv-marathi-1080p.jpg`
+80. NDTV Rajasthan (1080p) | News | https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0080-ndtv-rajasthan-1080p.jpg`
+81. NE News (576p) | News | https://fta.ektv.in/live/681/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0081-ne-news-576p.jpg`
+82. News 1 India (576p) | News | https://fta.ektv.in/live/102/102_0.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0082-news-1-india-576p.jpg`
+83. News 21 (1080p) | News | https://stream.ottlive.co.in/news21/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0084-news-21-1080p.jpg`
+84. News Daily 24 (576p) | News | https://fta.ektv.in/live/316/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0085-news-daily-24-576p.jpg`
+85. News India 24x7 (576p) | News | https://cdn.pishow.tv/ott/live/273/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0086-news-india-24x7-576p.jpg`
+86. News Leader (576p) | News | https://stream.ottlive.co.in/newsleader/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0087-news-leader-576p.jpg`
+87. News Live Bangla (576p) | News | https://cdn.pishow.tv/ott/live/10003/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0088-news-live-bangla-576p.jpg`
+88. News Marathi 24x7 (1080p) | News | https://stream.ottlive.co.in/newsmarathi/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0089-news-marathi-24x7-1080p.jpg`
+89. News State Maharashtra Goa (720p) | News | https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0090-news-state-maharashtra-goa-720p.jpg`
+90. News TV India (720p) | News | https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0091-news-tv-india-720p.jpg`
+91. News18 Bangla (1080p) | News | https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0092-news18-bangla-1080p.jpg`
+92. News18 Bihar Jharkhand (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0093-news18-bihar-jharkhand-1080p.jpg`
+93. News18 Delhi NCR JK (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0094-news18-delhi-ncr-jk-1080p.jpg`
 94. News18 Madhya Pradesh/Chhattisgarh (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0095-news18-madhya-pradesh-chhattisgarh-1080p.jpg`
 95. News18 Punjab/Haryana/Himachal (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
@@ -222,36 +222,36 @@ Working channels: 282
    - Screenshot: `screenshots/south-asia-cricket/0109-raatdin-bangla-720p.jpg`
 109. Saam TV (576p) | News | https://fta.ektv.in/live/650/master.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0110-saam-tv-576p.jpg`
-110. Sadhna News Madhya Pradesh/Chhattisgarh (576p) | News | https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0111-sadhna-news-madhya-pradesh-chhattisgarh-576p.jpg`
-111. Samachar Plus 24x7 (576p) | News | https://fta.ektv.in/live/589/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0112-samachar-plus-24x7-576p.jpg`
-112. Surya Samachar (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0113-surya-samachar-576p.jpg`
-113. Swadesh News (720p) | News | https://cdn.pishow.tv/ott/live/465/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0114-swadesh-news-720p.jpg`
-114. Swaraj Express SMBC (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0115-swaraj-express-smbc-576p.jpg`
-115. Taaza TV (720p) | News | https://live.we2live.in/taazatv/live/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0116-taaza-tv-720p.jpg`
-116. Tara TV (720p) | News | https://stream.ottlive.co.in/taratv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0117-tara-tv-720p.jpg`
-117. The Bonus (1080p) | News | https://stream.ottlive.co.in/thebonus/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0118-the-bonus-1080p.jpg`
-118. The Voice TV (1080p) | News | https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0119-the-voice-tv-1080p.jpg`
-119. Times Now Navbharat (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0120-times-now-navbharat-1080p.jpg`
-120. Times Now Navbharat HD (1080p) | News | https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0121-times-now-navbharat-hd-1080p.jpg`
-121. TNP News (1080p) | News | https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0122-tnp-news-1080p.jpg`
-122. Top News Marathi (1080p) | News | https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0123-top-news-marathi-1080p.jpg`
-123. Total TV Haryana (1080p) | News | https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0124-total-tv-haryana-1080p.jpg`
-124. TV27 News (1080p) | News | https://stream.ottlive.co.in/tv27/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0125-tv27-news-1080p.jpg`
+110. Sach Bedhadak (576p) | News | https://sbnews.nexcdn.online/sbnews/live/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0111-sach-bedhadak-576p.jpg`
+111. Sadhna News Madhya Pradesh/Chhattisgarh (576p) | News | https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0112-sadhna-news-madhya-pradesh-chhattisgarh-576p.jpg`
+112. Samachar Plus 24x7 (576p) | News | https://fta.ektv.in/live/589/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0113-samachar-plus-24x7-576p.jpg`
+113. Surya Samachar (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0114-surya-samachar-576p.jpg`
+114. Swadesh News (720p) | News | https://cdn.pishow.tv/ott/live/465/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0115-swadesh-news-720p.jpg`
+115. Swaraj Express SMBC (576p) | News | https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0116-swaraj-express-smbc-576p.jpg`
+116. Taaza TV (720p) | News | https://live.we2live.in/taazatv/live/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0117-taaza-tv-720p.jpg`
+117. Tara TV (720p) | News | https://stream.ottlive.co.in/taratv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0118-tara-tv-720p.jpg`
+118. The Bonus (1080p) | News | https://stream.ottlive.co.in/thebonus/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0119-the-bonus-1080p.jpg`
+119. The Voice TV (1080p) | News | https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0120-the-voice-tv-1080p.jpg`
+120. Times Now Navbharat (1080p) | News | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a5ee7c4e7a2a4b15a22a3bcf523b9776/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0121-times-now-navbharat-1080p.jpg`
+121. Times Now Navbharat HD (1080p) | News | https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0122-times-now-navbharat-hd-1080p.jpg`
+122. TNP News (1080p) | News | https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0123-tnp-news-1080p.jpg`
+123. Top News Marathi (1080p) | News | https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0124-top-news-marathi-1080p.jpg`
+124. Total TV Haryana (1080p) | News | https://d2lk5u59tns74c.cloudfront.net/out/v1/4836fb71b5764f70ab1f3815e0295dfd/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0125-total-tv-haryana-1080p.jpg`
 125. TV30 India (1080p) | News | https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0126-tv30-india-1080p.jpg`
 126. TV45 (1080p) | News | https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
@@ -262,18 +262,18 @@ Working channels: 282
    - Screenshot: `screenshots/south-asia-cricket/0129-tv7-national-1080p.jpg`
 129. TVN News (576p) | News | https://cdn.pishow.tv/ott/live/10010/master.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0130-tvn-news-576p.jpg`
-130. Vande Bharat News (1080p) | News | https://stream.ottlive.co.in/vandebharatnews/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0131-vande-bharat-news-1080p.jpg`
-131. Vistaar News (1080p) | News | https://stream.ottlive.co.in/vistaartv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0132-vistaar-news-1080p.jpg`
-132. ZillarBarta News (720p) | News | https://server.zillarbarta.com/zillarbarta/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0133-zillarbarta-news-720p.jpg`
-133. Zee Cinema HD (1080p) | Movies | https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0134-zee-cinema-hd-1080p.jpg`
-134. Sony Max (720p) | Movies | https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0135-sony-max-720p.jpg`
-135. Colors Cineplex (576p) | Movies | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0136-colors-cineplex-576p.jpg`
+130. Vistaar News (1080p) | News | https://stream.ottlive.co.in/vistaartv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0131-vistaar-news-1080p.jpg`
+131. ZillarBarta News (720p) | News | https://server.zillarbarta.com/zillarbarta/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0132-zillarbarta-news-720p.jpg`
+132. Zee Cinema HD (1080p) | Movies | https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0133-zee-cinema-hd-1080p.jpg`
+133. Sony Max (720p) | Movies | https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0134-sony-max-720p.jpg`
+134. Colors Cineplex (576p) | Movies | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0135-colors-cineplex-576p.jpg`
+135. B4U Movies (576p) | Movies | https://cdn.pishow.tv/ott/live/419/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0136-b4u-movies-576p.jpg`
 136. B4U Kadak (576p) | Movies | https://cdn.pishow.tv/ott/live/227/master.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0137-b4u-kadak-576p.jpg`
 137. Goldmines (576p) | Movies | https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
@@ -360,211 +360,221 @@ Working channels: 282
    - Screenshot: `screenshots/south-asia-cricket/0178-ananda-tv-720p.jpg`
 178. Anjan TV (720p) | Entertainment | https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8
    - Screenshot: `screenshots/south-asia-cricket/0179-anjan-tv-720p.jpg`
-179. DD Arun Prabha (576p) | Entertainment | https://cdn.pishow.tv/ott/live/32/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0180-dd-arun-prabha-576p.jpg`
-180. DD Bangla (576p) | Entertainment | https://cdn.pishow.tv/ott/live/37/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0181-dd-bangla-576p.jpg`
-181. DD Bihar (720p) | Entertainment | https://cdn.pishow.tv/ott/live/35/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0182-dd-bihar-720p.jpg`
-182. DD Chhattisgarh (720p) | Entertainment | https://cdn.pishow.tv/ott/live/15/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0183-dd-chhattisgarh-720p.jpg`
-183. DD Goa (576p) | Entertainment | https://fta.ektv.in/live/367/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0184-dd-goa-576p.jpg`
-184. DD Haryana (576p) | Entertainment | https://fta.ektv.in/live/580/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0185-dd-haryana-576p.jpg`
-185. DD Himachal Pradesh (576p) | Entertainment | https://fta.ektv.in/live/575/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0186-dd-himachal-pradesh-576p.jpg`
-186. DD Jharkhand (576p) | Entertainment | https://cdn.pishow.tv/ott/live/1617/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0187-dd-jharkhand-576p.jpg`
-187. DD Madhya Pradesh (720p) | Entertainment | https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0188-dd-madhya-pradesh-720p.jpg`
-188. DD Sahyadri (576p) | Entertainment | https://fta.ektv.in/live/187/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0189-dd-sahyadri-576p.jpg`
-189. DD Tripura (504p) | Entertainment | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0190-dd-tripura-504p.jpg`
-190. DD Uttarakhand (720p) | Entertainment | https://cdn.pishow.tv/ott/live/17/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0191-dd-uttarakhand-720p.jpg`
-191. E 24 (720p) | Entertainment | https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0192-e-24-720p.jpg`
-192. Enter10 Bangla HD | Entertainment | https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0193-enter10-bangla-hd.jpg`
-193. Enterr 10 Bangla (720p) | Entertainment | https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0194-enterr-10-bangla-720p.jpg`
-194. Epic Bharat (576p) | Entertainment | https://fta.ektv.in/live/471/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0195-epic-bharat-576p.jpg`
-195. Epic Bharat Digital (1080p) | Entertainment | https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0196-epic-bharat-digital-1080p.jpg`
-196. Epic Kids Digital (1080p) | Entertainment | https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0197-epic-kids-digital-1080p.jpg`
-197. Fakt Marathi (576p) | Entertainment | https://fta.ektv.in/live/188/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0198-fakt-marathi-576p.jpg`
-198. Friends TV (1080p) | Entertainment | https://server.playontv.in/friendstv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0199-friends-tv-1080p.jpg`
-199. Gangaur TV (1080p) | Entertainment | https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0200-gangaur-tv-1080p.jpg`
-200. Green Gold TV (1080p) | Entertainment | https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0201-green-gold-tv-1080p.jpg`
-201. Jan TV (576p) | Entertainment | https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0202-jan-tv-576p.jpg`
-202. Khushboo Bangla (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1473/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0203-khushboo-bangla-720p.jpg`
-203. Mango (India) (576p) | Entertainment | https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0204-mango-india-576p.jpg`
-204. Manoranjan TV (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1013/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0205-manoranjan-tv-720p.jpg`
-205. Mh 1 Prime (576p) | Entertainment | https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0206-mh-1-prime-576p.jpg`
-206. MH One Dil Se (576p) | Entertainment | https://fta.ektv.in/live/351/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0207-mh-one-dil-se-576p.jpg`
-207. My TV (Bangladesh) (480p) | Entertainment | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0208-my-tv-bangladesh-480p.jpg`
-208. Network 10 (720p) | Entertainment | https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0209-network-10-720p.jpg`
-209. Orange Bangla TV (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1499/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0210-orange-bangla-tv-720p.jpg`
-210. Parvasi TV (720p) | Entertainment | https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-   - Screenshot: `screenshots/south-asia-cricket/0211-parvasi-tv-720p.jpg`
-211. Q TV (576p) | Entertainment | https://fta.ektv.in/live/25/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0212-q-tv-576p.jpg`
-212. Rajdhani TV (1080p) | Entertainment | https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0213-rajdhani-tv-1080p.jpg`
-213. Rongeen TV (720p) | Entertainment | https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0214-rongeen-tv-720p.jpg`
-214. Rupasi Bangla (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1039/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0215-rupasi-bangla-720p.jpg`
-215. Sangeet Bangla (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1143/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0216-sangeet-bangla-720p.jpg`
-216. SRK TV (1080p) | Entertainment | https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0217-srk-tv-1080p.jpg`
-217. Swastik Stories (1080p) | Entertainment | https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0218-swastik-stories-1080p.jpg`
-218. The Jungle Book (1080p) | Entertainment | https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0219-the-jungle-book-1080p.jpg`
-219. U Bangla (1080p) | Entertainment | https://stream.ottlive.co.in/ubangla/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0220-u-bangla-1080p.jpg`
-220. Unique TV (576p) | Entertainment | https://fta.ektv.in/live/688/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0221-unique-tv-576p.jpg`
-221. Vii MEDIA (1080p) | Entertainment | https://viimedia.akamaized.net/viimedia/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0222-vii-media-1080p.jpg`
-222. ZB Cartoon (1080p) | Entertainment | https://server.zillarbarta.com/zbcatun/video.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0223-zb-cartoon-1080p.jpg`
-223. Zingabad (1080p) | Entertainment | https://stream.ottlive.co.in/zingabad/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0224-zingabad-1080p.jpg`
-224. Zodiak TV (1080p) | Entertainment | https://ranacable.duckdns.org/ZodiakTv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0225-zodiak-tv-1080p.jpg`
-225. 9XM (1080p) | Music | https://wiselp.wiseplayout.com/9XM/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0226-9xm-1080p.jpg`
-226. Zoom (India) (720p) | Music | https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0227-zoom-india-720p.jpg`
-227. YRF Music (1080p) | Music | https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0228-yrf-music-1080p.jpg`
-228. YRF Music Nepal | Music | https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0229-yrf-music-nepal.jpg`
-229. 9X Jalwa (1080p) | Music | https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0230-9x-jalwa-1080p.jpg`
-230. 9X Jhakaas (1080p) | Music | https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0231-9x-jhakaas-1080p.jpg`
-231. CTV (India) (1080p) | Music | https://stream.ottlive.co.in/ctv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0232-ctv-india-1080p.jpg`
-232. Dhoom Music (720p) | Music | https://cdn.pishow.tv/ott/live/1456/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0233-dhoom-music-720p.jpg`
-233. Epic Music (576p) | Music | https://fta.ektv.in/live/469/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0234-epic-music-576p.jpg`
-234. Epic Music Digital (1080p) | Music | https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0235-epic-music-digital-1080p.jpg`
-235. Insync (576p) | Music | https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0236-insync-576p.jpg`
-236. Mastiii (576p) | Music | https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0237-mastiii-576p.jpg`
-237. Music India (576p) | Music | https://fta.ektv.in/live/158/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0238-music-india-576p.jpg`
-238. Sangeet Marathi (720p) | Music | https://cdn.pishow.tv/ott/live/1229/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0239-sangeet-marathi-720p.jpg`
-239. Songdew TV (396p) | Music | https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-   - Screenshot: `screenshots/south-asia-cricket/0240-songdew-tv-396p.jpg`
-240. Steelbird Music (720p) [Not 24/7] | Music | https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0241-steelbird-music-720p-not-24-7.jpg`
-241. Vision Beats (720p) | Music | http://a-edge.bliscdn.com/Visionbeats/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0242-vision-beats-720p.jpg`
-242. ZB Music (720p) | Music | https://server.zillarbarta.com/zbmusic/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0243-zb-music-720p.jpg`
-243. DD Sports (1080p) | Sports | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0244-dd-sports-1080p.jpg`
-244. DD Sports HD (1080p) | Sports | https://cdn.pishow.tv/ott/live/1161/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0245-dd-sports-hd-1080p.jpg`
-245. Kabaddi 24x7 (720p) | Sports | https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0246-kabaddi-24x7-720p.jpg`
-246. Ayush Next Communication Network (576p) | Infotainment | https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0247-ayush-next-communication-network-576p.jpg`
-247. BVG (576p) | Infotainment | https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0248-bvg-576p.jpg`
-248. Channel S (Bangladesh) (720p) | Infotainment | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0249-channel-s-bangladesh-720p.jpg`
-249. Epic Crimes (1080p) | Infotainment | https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0250-epic-crimes-1080p.jpg`
-250. Food Food (1080p) | Infotainment | https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0251-food-food-1080p.jpg`
-251. Gyandarshan (720p) | Infotainment | https://cdn.pishow.tv/ott/live/14/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0252-gyandarshan-720p.jpg`
-252. Gyandarshan HD (576p) | Infotainment | https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0253-gyandarshan-hd-576p.jpg`
-253. M3U World 4K (1080p) | Infotainment | https://m3uworld4k.paid4k.workers.dev/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0254-m3u-world-4k-1080p.jpg`
-254. WeatherSpy (India) (720p) | Infotainment | https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0255-weatherspy-india-720p.jpg`
-255. Republic TV (1080p) | News | https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0256-republic-tv-1080p.jpg`
-256. BT TV (720p) | News | https://feeds.intoday.in/bttv/itgd.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0257-bt-tv-720p.jpg`
-257. CNBC TV18 (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0258-cnbc-tv18-1080p.jpg`
-258. CNN News 18 | News | https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0259-cnn-news-18.jpg`
-259. CNN News 18 (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0260-cnn-news-18-1080p.jpg`
-260. CVR English (720p) | News | https://cdn.pishow.tv/ott/live/425/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0261-cvr-english-720p.jpg`
-261. Hornbill TV (576p) | News | https://fta.ektv.in/live/710/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0262-hornbill-tv-576p.jpg`
-262. India Ahead (576p) | News | https://cdn.pishow.tv/ott/live/269/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0263-india-ahead-576p.jpg`
-263. Indywood TV (720p) | News | https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0264-indywood-tv-720p.jpg`
-264. MediBizTV (720p) | News | https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0265-medibiztv-720p.jpg`
-265. NDTV (1080p) | News | https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0266-ndtv-1080p.jpg`
-266. NDTV 24x7 (720p) | News | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0267-ndtv-24x7-720p.jpg`
-267. NDTV Good Times (1080p) | News | https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0268-ndtv-good-times-1080p.jpg`
-268. News9Live (1080p) | News | https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0269-news9live-1080p.jpg`
-269. RT India (1080p) | News | https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0270-rt-india-1080p.jpg`
-270. KCM India (1080p) [Geo-blocked] | Movies | https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0271-kcm-india-1080p-geo-blocked.jpg`
-271. Animax Asia India (1080p) [Geo-blocked] | Entertainment | https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0272-animax-asia-india-1080p-geo-blocked.jpg`
-272. Cartoon Network (Pakistan) | Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0273-cartoon-network-pakistan.jpg`
-273. DD Nagaland (504p) | Entertainment | https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0274-dd-nagaland-504p.jpg`
-274. Hi Dost! (720p) | Entertainment | https://cdn.pishow.tv/ott/live/224/master.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0275-hi-dost-720p.jpg`
-275. MTV (India) (396p) | Entertainment | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0276-mtv-india-396p.jpg`
-276. TV BRICS English (1080p) | Entertainment | https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0277-tv-brics-english-1080p.jpg`
-277. Cricket Gold (1080p) | Sports | https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0278-cricket-gold-1080p.jpg`
-278. Pickleball Now (720p) [Geo-blocked] | Sports | https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0279-pickleball-now-720p-geo-blocked.jpg`
-279. Willow Sports (1080p) | Sports | https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0280-willow-sports-1080p.jpg`
-280. DocuBay TV (1080p) | Infotainment | https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0281-docubay-tv-1080p.jpg`
-281. History TV18 HD (1080p) [Geo-blocked] | Infotainment | https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0282-history-tv18-hd-1080p-geo-blocked.jpg`
-282. Vyas Channel (576p) | Infotainment | https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
-   - Screenshot: `screenshots/south-asia-cricket/0283-vyas-channel-576p.jpg`
+179. Boishakhi TV | Entertainment | https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0180-boishakhi-tv.jpg`
+180. DD Arun Prabha (576p) | Entertainment | https://cdn.pishow.tv/ott/live/32/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0181-dd-arun-prabha-576p.jpg`
+181. DD Bangla (576p) | Entertainment | https://cdn.pishow.tv/ott/live/37/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0182-dd-bangla-576p.jpg`
+182. DD Bihar (720p) | Entertainment | https://cdn.pishow.tv/ott/live/35/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0183-dd-bihar-720p.jpg`
+183. DD Chhattisgarh (720p) | Entertainment | https://cdn.pishow.tv/ott/live/15/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0184-dd-chhattisgarh-720p.jpg`
+184. DD Goa (576p) | Entertainment | https://fta.ektv.in/live/367/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0185-dd-goa-576p.jpg`
+185. DD Haryana (576p) | Entertainment | https://fta.ektv.in/live/580/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0186-dd-haryana-576p.jpg`
+186. DD Himachal Pradesh (576p) | Entertainment | https://fta.ektv.in/live/575/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0187-dd-himachal-pradesh-576p.jpg`
+187. DD Jharkhand (576p) | Entertainment | https://cdn.pishow.tv/ott/live/1617/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0188-dd-jharkhand-576p.jpg`
+188. DD Kashir (576p) | Entertainment | https://cdn.pishow.tv/ott/live/16/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0189-dd-kashir-576p.jpg`
+189. DD Madhya Pradesh (720p) | Entertainment | https://mumbai-edge.smartplaytv.in/ddmadhyapradesh/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0190-dd-madhya-pradesh-720p.jpg`
+190. DD Rajasthan (720p) | Entertainment | https://cdn.pishow.tv/ott/live/34/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0191-dd-rajasthan-720p.jpg`
+191. DD Sahyadri (576p) | Entertainment | https://fta.ektv.in/live/187/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0192-dd-sahyadri-576p.jpg`
+192. DD Tripura (504p) | Entertainment | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0193-dd-tripura-504p.jpg`
+193. DD Uttarakhand (720p) | Entertainment | https://cdn.pishow.tv/ott/live/17/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0194-dd-uttarakhand-720p.jpg`
+194. E 24 (720p) | Entertainment | https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0195-e-24-720p.jpg`
+195. Enter10 Bangla HD | Entertainment | https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0196-enter10-bangla-hd.jpg`
+196. Enterr 10 Bangla (720p) | Entertainment | https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0197-enterr-10-bangla-720p.jpg`
+197. Epic Bharat (576p) | Entertainment | https://fta.ektv.in/live/471/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0198-epic-bharat-576p.jpg`
+198. Epic Bharat Digital (1080p) | Entertainment | https://dt4psgz92awc5.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0199-epic-bharat-digital-1080p.jpg`
+199. Epic Kids Digital (1080p) | Entertainment | https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0200-epic-kids-digital-1080p.jpg`
+200. Fakt Marathi (576p) | Entertainment | https://fta.ektv.in/live/188/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0201-fakt-marathi-576p.jpg`
+201. Friends TV (1080p) | Entertainment | https://server.playontv.in/friendstv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0202-friends-tv-1080p.jpg`
+202. Gangaur TV (1080p) | Entertainment | https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0203-gangaur-tv-1080p.jpg`
+203. Green Gold TV (1080p) | Entertainment | https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0204-green-gold-tv-1080p.jpg`
+204. Jan TV (576p) | Entertainment | https://d1msejlow1t3l4.cloudfront.net/fta/jantv/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0205-jan-tv-576p.jpg`
+205. Khushboo Bangla (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1473/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0206-khushboo-bangla-720p.jpg`
+206. KTV Bangla (1080p) | Entertainment | https://stream.ottlive.co.in/ktvbangla/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0207-ktv-bangla-1080p.jpg`
+207. Mango (India) (576p) | Entertainment | https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0208-mango-india-576p.jpg`
+208. Manoranjan TV (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1013/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0209-manoranjan-tv-720p.jpg`
+209. Mh 1 Prime (576p) | Entertainment | https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0210-mh-1-prime-576p.jpg`
+210. MH One Dil Se (576p) | Entertainment | https://fta.ektv.in/live/351/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0211-mh-one-dil-se-576p.jpg`
+211. Network 10 (720p) | Entertainment | https://mumbai-edge.smartplaytv.in/Network10/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0212-network-10-720p.jpg`
+212. Orange Bangla TV (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1499/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0213-orange-bangla-tv-720p.jpg`
+213. Parvasi TV (720p) | Entertainment | https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+   - Screenshot: `screenshots/south-asia-cricket/0214-parvasi-tv-720p.jpg`
+214. Q TV (576p) | Entertainment | https://fta.ektv.in/live/25/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0215-q-tv-576p.jpg`
+215. Rajdhani TV (1080p) | Entertainment | https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0216-rajdhani-tv-1080p.jpg`
+216. Rongeen TV (720p) | Entertainment | https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0217-rongeen-tv-720p.jpg`
+217. Rupasi Bangla (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1039/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0218-rupasi-bangla-720p.jpg`
+218. Sangeet Bangla (720p) | Entertainment | https://cdn.pishow.tv/ott/live/1143/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0219-sangeet-bangla-720p.jpg`
+219. SRK TV (1080p) | Entertainment | https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0220-srk-tv-1080p.jpg`
+220. Swastik Stories (1080p) | Entertainment | https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0221-swastik-stories-1080p.jpg`
+221. The Jungle Book (1080p) | Entertainment | https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0222-the-jungle-book-1080p.jpg`
+222. U Bangla (1080p) | Entertainment | https://stream.ottlive.co.in/ubangla/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0223-u-bangla-1080p.jpg`
+223. Unique TV (576p) | Entertainment | https://fta.ektv.in/live/688/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0224-unique-tv-576p.jpg`
+224. Vii MEDIA (1080p) | Entertainment | https://viimedia.akamaized.net/viimedia/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0225-vii-media-1080p.jpg`
+225. ZB Cartoon (1080p) | Entertainment | https://server.zillarbarta.com/zbcatun/video.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0226-zb-cartoon-1080p.jpg`
+226. Zingabad (1080p) | Entertainment | https://stream.ottlive.co.in/zingabad/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0227-zingabad-1080p.jpg`
+227. 9XM (1080p) | Music | https://wiselp.wiseplayout.com/9XM/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0228-9xm-1080p.jpg`
+228. Zoom (India) (720p) | Music | https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0229-zoom-india-720p.jpg`
+229. YRF Music (1080p) | Music | https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0230-yrf-music-1080p.jpg`
+230. YRF Music Nepal | Music | https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0231-yrf-music-nepal.jpg`
+231. 9X Jalwa (1080p) | Music | https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0232-9x-jalwa-1080p.jpg`
+232. 9X Jhakaas (1080p) | Music | https://amg01281-9xmediapvtltd-9xjhakaas-samsungin-ci2cs.amagi.tv/playlist/amg01281-9xmediapvtltd-9xjhakaas-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0233-9x-jhakaas-1080p.jpg`
+233. CTV (India) (1080p) | Music | https://stream.ottlive.co.in/ctv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0234-ctv-india-1080p.jpg`
+234. Dhoom Music (720p) | Music | https://cdn.pishow.tv/ott/live/1456/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0235-dhoom-music-720p.jpg`
+235. Epic Music (576p) | Music | https://fta.ektv.in/live/469/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0236-epic-music-576p.jpg`
+236. Epic Music Digital (1080p) | Music | https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0237-epic-music-digital-1080p.jpg`
+237. Insync (576p) | Music | https://d1msejlow1t3l4.cloudfront.net/fta/insync/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0238-insync-576p.jpg`
+238. Mastiii (576p) | Music | https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0239-mastiii-576p.jpg`
+239. Music India (576p) | Music | https://fta.ektv.in/live/158/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0240-music-india-576p.jpg`
+240. Sangeet Marathi (720p) | Music | https://cdn.pishow.tv/ott/live/1229/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0241-sangeet-marathi-720p.jpg`
+241. Songdew TV (396p) | Music | https://yuppnimrestreammum.akamaized.net/181224/smil:songdewtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+   - Screenshot: `screenshots/south-asia-cricket/0242-songdew-tv-396p.jpg`
+242. Steelbird Music (720p) [Not 24/7] | Music | https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0243-steelbird-music-720p-not-24-7.jpg`
+243. Vision Beats (720p) | Music | http://a-edge.bliscdn.com/Visionbeats/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0244-vision-beats-720p.jpg`
+244. ZB Music (720p) | Music | https://server.zillarbarta.com/zbmusic/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0245-zb-music-720p.jpg`
+245. DD Sports (1080p) | Sports | https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0246-dd-sports-1080p.jpg`
+246. DD Sports HD (1080p) | Sports | https://cdn.pishow.tv/ott/live/1161/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0247-dd-sports-hd-1080p.jpg`
+247. Kabaddi 24x7 (720p) | Sports | https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0248-kabaddi-24x7-720p.jpg`
+248. Ayush Next Communication Network (576p) | Infotainment | https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0249-ayush-next-communication-network-576p.jpg`
+249. BVG (576p) | Infotainment | https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0250-bvg-576p.jpg`
+250. Channel S (Bangladesh) (720p) | Infotainment | https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0251-channel-s-bangladesh-720p.jpg`
+251. Epic Crimes (1080p) | Infotainment | https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0252-epic-crimes-1080p.jpg`
+252. Food Food (1080p) | Infotainment | https://d2lk5u59tns74c.cloudfront.net/out/v1/ffc601b3dc8d41c5b09115702538d75a/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0253-food-food-1080p.jpg`
+253. Gyandarshan (720p) | Infotainment | https://cdn.pishow.tv/ott/live/14/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0254-gyandarshan-720p.jpg`
+254. Gyandarshan HD (576p) | Infotainment | https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0255-gyandarshan-hd-576p.jpg`
+255. M3U World 4K (1080p) | Infotainment | https://m3uworld4k.paid4k.workers.dev/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0256-m3u-world-4k-1080p.jpg`
+256. WeatherSpy (India) (720p) | Infotainment | https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0257-weatherspy-india-720p.jpg`
+257. Republic TV (1080p) | News | https://samsung-republictv.amagi.tv/ts-ap-s1-n1/playlist/samsungin-republictv-samsungindia/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0258-republic-tv-1080p.jpg`
+258. BT TV (720p) | News | https://feeds.intoday.in/bttv/itgd.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0259-bt-tv-720p.jpg`
+259. CNBC TV18 (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0260-cnbc-tv18-1080p.jpg`
+260. CNBC TV18 Prime HD (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0261-cnbc-tv18-prime-hd-1080p.jpg`
+261. CNN News 18 | News | https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0262-cnn-news-18.jpg`
+262. CNN News 18 (1080p) | News | https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0263-cnn-news-18-1080p.jpg`
+263. CVR English (720p) | News | https://cdn.pishow.tv/ott/live/425/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0264-cvr-english-720p.jpg`
+264. Hornbill TV (576p) | News | https://fta.ektv.in/live/710/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0265-hornbill-tv-576p.jpg`
+265. India Ahead (576p) | News | https://cdn.pishow.tv/ott/live/269/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0266-india-ahead-576p.jpg`
+266. Indywood TV (720p) | News | https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0267-indywood-tv-720p.jpg`
+267. MediBizTV (720p) | News | https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0268-medibiztv-720p.jpg`
+268. NDTV (1080p) | News | https://web-ndtv24x7-uk.akamaized.net/hls/live/2109290/ndtv24x7uk/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0269-ndtv-1080p.jpg`
+269. NDTV 24x7 (720p) | News | https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0270-ndtv-24x7-720p.jpg`
+270. NDTV Good Times (1080p) | News | https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0271-ndtv-good-times-1080p.jpg`
+271. News9Live (1080p) | News | https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0272-news9live-1080p.jpg`
+272. NewsX (576p) | News | https://cdn.pishow.tv/ott/live/1765/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0273-newsx-576p.jpg`
+273. NewsX World (576p) | News | https://cdn.pishow.tv/ott/live/1049/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0274-newsx-world-576p.jpg`
+274. RT India (1080p) | News | https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0275-rt-india-1080p.jpg`
+275. KCM India (1080p) [Geo-blocked] | Movies | https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0276-kcm-india-1080p-geo-blocked.jpg`
+276. Animax Asia India (1080p) [Geo-blocked] | Entertainment | https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0277-animax-asia-india-1080p-geo-blocked.jpg`
+277. Cartoon Network (Pakistan) | Entertainment | https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0278-cartoon-network-pakistan.jpg`
+278. DD Nagaland (504p) | Entertainment | https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0279-dd-nagaland-504p.jpg`
+279. Hi Dost! (720p) | Entertainment | https://cdn.pishow.tv/ott/live/224/master.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0280-hi-dost-720p.jpg`
+280. MTV (India) (396p) | Entertainment | https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0281-mtv-india-396p.jpg`
+281. TV BRICS English (1080p) | Entertainment | https://engbrics.mediacdn.ru/cdn/brics/english/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0282-tv-brics-english-1080p.jpg`
+282. Cricket Gold (1080p) | Sports | https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0283-cricket-gold-1080p.jpg`
+283. Pickleball Now (720p) [Geo-blocked] | Sports | https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0284-pickleball-now-720p-geo-blocked.jpg`
+284. Willow Sports (1080p) | Sports | https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0285-willow-sports-1080p.jpg`
+285. DocuBay TV (1080p) | Infotainment | https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0286-docubay-tv-1080p.jpg`
+286. History TV18 HD (1080p) [Geo-blocked] | Infotainment | https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0287-history-tv18-hd-1080p-geo-blocked.jpg`
+287. Vyas Channel (576p) | Infotainment | https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8
+   - Screenshot: `screenshots/south-asia-cricket/0288-vyas-channel-576p.jpg`
