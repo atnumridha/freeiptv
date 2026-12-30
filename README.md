@@ -60,12 +60,12 @@ Generated files:
 
 ## Latest Build Stats
 
-- Checked HLS streams: 448
-- Published channels: 350
+- Checked HLS streams: 444
+- Published channels: 342
 - Duplicate stream URLs skipped: 11
 - Potential duplicate channels skipped: 0
 - Manual exclusions skipped: 0
-- Incompatible fMP4 HLS streams skipped: 3
+- Incompatible fMP4 HLS streams skipped: 7
 - IP-literal HLS streams skipped: 26
 - Always-included failed probes published: 2
 - Probe mode: HLS segment probe
@@ -185,4 +185,3 @@ python3 scripts/build_playlist.py --refresh-workers 24 --refresh-timeout 60 --ca
 
 If the generated playlist, reports, README, or screenshots change, the workflow
 commits and pushes the updates back to `main`.
-- Screenshot playback captures: 345/350
